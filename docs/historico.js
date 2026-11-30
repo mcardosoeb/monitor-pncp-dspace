@@ -808,5 +808,32 @@ window.HISTORICO = [
     "atualizacao_painel": "27/11/2026 16:47:36",
     "erro": null,
     "email_enviado": true
+  },
+  {
+    "data_hora": "2026-11-30T11:53:51-03:00",
+    "data_hora_fmt": "30/11/2026 11:53",
+    "om": "15ª Cia Inf Mtz",
+    "publicados_pncp": 37,
+    "no_dspace": 35,
+    "percentual": "92,1%",
+    "total_processos": 37,
+    "qtd_falta": 2,
+    "falta": [
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Aviso de Contratação Direta, 48/2027, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-001184/2027",
+        "status": "NÃO ENCONTRADO"
+      },
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Aviso de Contratação Direta, 74/2026, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-025017/2026",
+        "status": "NÃO ENCONTRADO"
+      }
+    ],
+    "atualizacao_painel": "30/11/2026 11:53:55",
+    "erro": null,
+    "email_enviado": true
   }
 ];
