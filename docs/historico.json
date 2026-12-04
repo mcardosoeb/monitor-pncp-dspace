@@ -1054,5 +1054,44 @@
     "atualizacao_painel": "03/12/2026 17:54:17",
     "erro": null,
     "email_enviado": true
+  },
+  {
+    "data_hora": "2026-12-04T11:54:52-03:00",
+    "data_hora_fmt": "04/12/2026 11:54",
+    "om": "15ª Cia Inf Mtz",
+    "publicados_pncp": 39,
+    "no_dspace": 35,
+    "percentual": "83,3%",
+    "total_processos": 39,
+    "qtd_falta": 4,
+    "falta": [
+      {
+        "modalidade": "PREGAO",
+        "titulo": "Edital, 77/2026, Pregão - Eletrônico, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-025758/2026",
+        "status": "NÃO ENCONTRADO"
+      },
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Ato que autoriza a Contratação Direta, 76/2026, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-025502/2026",
+        "status": "NÃO ENCONTRADO"
+      },
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Aviso de Contratação Direta, 48/2027, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-001184/2027",
+        "status": "NÃO ENCONTRADO"
+      },
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Aviso de Contratação Direta, 74/2026, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-025017/2026",
+        "status": "NÃO ENCONTRADO"
+      }
+    ],
+    "atualizacao_painel": "04/12/2026 11:54:56",
+    "erro": null,
+    "email_enviado": true
   }
 ]
