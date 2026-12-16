@@ -1495,5 +1495,32 @@ window.HISTORICO = [
     "atualizacao_painel": "16/12/2026 03:51:01",
     "erro": null,
     "email_enviado": true
+  },
+  {
+    "data_hora": "2026-12-16T05:52:16-03:00",
+    "data_hora_fmt": "16/12/2026 05:52",
+    "om": "15ª Cia Inf Mtz",
+    "publicados_pncp": 40,
+    "no_dspace": 38,
+    "percentual": "92,7%",
+    "total_processos": 40,
+    "qtd_falta": 2,
+    "falta": [
+      {
+        "modalidade": "PREGAO",
+        "titulo": "Edital, 75/2026, Pregão - Eletrônico, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103-1-026227/2026",
+        "status": "NÃO ENCONTRADO"
+      },
+      {
+        "modalidade": "DISPENSA",
+        "titulo": "Aviso de Contratação Direta, 48/2027, Dispensa, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2027/1184",
+        "status": "NÃO ENCONTRADO"
+      }
+    ],
+    "atualizacao_painel": "16/12/2026 05:52:20",
+    "erro": null,
+    "email_enviado": true
   }
 ];
