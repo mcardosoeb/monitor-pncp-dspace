@@ -2098,5 +2098,26 @@ window.HISTORICO = [
     "atualizacao_painel": "29/12/2026 20:59:22",
     "erro": null,
     "email_enviado": true
+  },
+  {
+    "data_hora": "2026-12-30T17:30:11-03:00",
+    "data_hora_fmt": "30/12/2026 17:30",
+    "om": "15ª Cia Inf Mtz",
+    "publicados_pncp": 41,
+    "no_dspace": 41,
+    "percentual": "95,3%",
+    "total_processos": 41,
+    "qtd_falta": 1,
+    "falta": [
+      {
+        "modalidade": "PREGAO",
+        "titulo": "Edital, 54/2027, Pregão - Eletrônico, 160227, 15ª COMPANHIA DE INFANTARIA MECANIZADO",
+        "link_pncp": "https://pncp.gov.br/app/editais/00394452000103/2027/1289",
+        "status": "NÃO ENCONTRADO"
+      }
+    ],
+    "atualizacao_painel": "30/12/2026 17:30:15",
+    "erro": null,
+    "email_enviado": true
   }
 ];
